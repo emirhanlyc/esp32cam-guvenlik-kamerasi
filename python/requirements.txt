@@ -1,0 +1,6 @@
+opencv-python
+numpy
+Pillow
+mediapipe
+face_recognition
+python-dotenv

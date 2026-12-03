@@ -1,0 +1,21 @@
+# Gizli bilgiler
+.env
+
+# Çalışma sırasında oluşan kayıtlar (yüz fotoğrafları, alarm görüntüleri)
+guvenlik_kayitlari/
+tanidik_yuzler/
+
+# Eski / geçici dosyalar
+kamera_kodu.py
+import cv2.py
+tempCodeRunnerFile.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör
+.vscode/
+.idea/
